@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "7SS264YKJ4.com.chrishein.jarvis",
+        "paths": [
+          "/jarvis/callback/",
+          "/jarvis/callback/*"
+        ]
+      }
+    ]
+  }
+}
